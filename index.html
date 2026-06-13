@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lipy — Learn a language by talking</title>
+  <meta name="description" content="Lipy is a language-learning app built around real conversations. Speak, listen, and improve your pronunciation — one conversation at a time." />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:title" content="Lipy — Learn a language by talking" />
+  <meta property="og:description" content="A language-learning app built around real conversations." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lipy.cc" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/">Lipy<span class="brand-dot">.</span></a>
+    <nav class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a class="btn btn-small" href="#get">Get the app</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Learn a language<br />by <span class="accent">actually talking</span>.</h1>
+        <p class="lead">
+          Lipy teaches you to speak a foreign language through real conversations —
+          listen, repeat, and get instant feedback on how you sound.
+        </p>
+        <div class="cta-row">
+          <a class="btn" href="#get">Start learning</a>
+          <a class="btn btn-ghost" href="#features">See features</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="bubble bubble-them">Bonjour ! Comment ça va&nbsp;?</div>
+        <div class="bubble bubble-you">Ça va bien, merci&nbsp;!</div>
+        <div class="bubble bubble-them">Parfait — on continue&nbsp;?</div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <h2>Why Lipy</h2>
+      <p class="section-sub">Conversation first. Everything else supports the talking.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="ico">💬</div>
+          <h3>Conversation-based</h3>
+          <p>Learn through real dialogues, not endless flashcards. Every lesson is something you'd actually say.</p>
+        </article>
+        <article class="card">
+          <div class="ico">🎤</div>
+          <h3>Speak &amp; be heard</h3>
+          <p>Record yourself and get feedback. Voice input checks whether you're saying it right.</p>
+        </article>
+        <article class="card">
+          <div class="ico">👄</div>
+          <h3>Pronunciation coaching</h3>
+          <p>Visual guidance for sounds and accent, so you're understood from day one.</p>
+        </article>
+        <article class="card">
+          <div class="ico">🌍</div>
+          <h3>Multiple languages</h3>
+          <p>Built to grow with you — learn more than one language as you progress.</p>
+        </article>
+        <article class="card">
+          <div class="ico">🎮</div>
+          <h3>Playful practice</h3>
+          <p>Games and bite-size exercises keep you coming back and make practice stick.</p>
+        </article>
+        <article class="card">
+          <div class="ico">🌗</div>
+          <h3>Light &amp; dark</h3>
+          <p>A clean, comfortable interface that looks great any time of day.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section section-alt">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>Listen</h3>
+          <p>Hear a native speaker in a real conversation.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>Repeat</h3>
+          <p>Say it back. Lipy listens and checks your answer.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>Improve</h3>
+          <p>Refine your pronunciation and move to the next line.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GET THE APP -->
+    <section id="get" class="section get">
+      <h2>Get Lipy</h2>
+      <p class="section-sub">Start your first conversation today.</p>
+      <div class="cta-row center">
+        <!-- TODO: replace # with your real App Store / Google Play links -->
+        <a class="btn" href="#">Download for iPhone</a>
+        <a class="btn btn-ghost" href="#">Get it on Android</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>&copy; <span id="year"></span> Lipy</span>
+    <span class="foot-sep">·</span>
+    <a href="https://lipy.cc">lipy.cc</a>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
